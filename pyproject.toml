@@ -1,0 +1,17 @@
+[project]
+name = "agent-engineer-training"
+version = "0.1.0"
+description = "AI Agent 工程师 14 周训练统一代码仓库（Week 01 Day 01 工程初始化）"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+agent-engineer-training = "agent_engineer_training.main:main"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agent_engineer_training"]
